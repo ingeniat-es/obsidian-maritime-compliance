@@ -1,0 +1,9 @@
+{
+  "id": "maritime-compliance-companion",
+  "name": "Maritime Compliance Companion",
+  "version": "0.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "Insert EU ETS, FuelEU and CII screening callouts into Obsidian notes.",
+  "author": "Ingeniat Estudios y Proyectos SL",
+  "authorUrl": "https://ingeniat.pro"
+}

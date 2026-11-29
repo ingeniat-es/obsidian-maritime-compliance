@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Maritime Compliance Companion"
+version: "0.2.0"
+date-released: 2026-11-29
+license: MIT
+abstract: "An Obsidian plugin for inserting EU ETS, FuelEU Maritime and CII screening callouts into notes."
+authors:
+  - name: "Ingeniat Estudios y Proyectos SL"
+    website: "https://ingeniat.pro"
+repository-code: "https://github.com/ingeniat-es/obsidian-maritime-compliance"
+url: "https://ingeniat.pro"
+keywords:
+  - obsidian
+  - maritime
+  - eu-ets
+  - fueleu
+  - cii

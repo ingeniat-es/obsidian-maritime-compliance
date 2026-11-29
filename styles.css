@@ -1,0 +1,19 @@
+.maritime-callout {
+  border-left: 4px solid var(--interactive-accent);
+  background: var(--background-secondary);
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+}
+
+.maritime-callout-row {
+  line-height: 1.5;
+}
+
+.maritime-error {
+  border-left: 4px solid var(--text-error);
+  background: var(--background-secondary);
+  color: var(--text-error);
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+}

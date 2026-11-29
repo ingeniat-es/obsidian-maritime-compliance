@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+main.js.map
+*.log
+.venv/
+__pycache__/
+config/
+private/
+# Unverified reconstructed source; keep out of the public artifact repo
+src/
+tests/
+package.json
+package-lock.json
+tsconfig.json
+esbuild.config.mjs
