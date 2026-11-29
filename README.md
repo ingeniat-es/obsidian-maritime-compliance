@@ -32,7 +32,17 @@ Copy `main.js`, `manifest.json` and `styles.css` into:
 
 Then enable the plugin in Obsidian settings.
 
-This repository publishes the tested v0.2.0 build artifact. Reconstructed source files are not part of the published artifact set.
+This repository contains both the TypeScript source and the tested v0.2.0 build artifact (`main.js`).
+
+## Development
+
+```bash
+npm install
+npm test
+npm run build
+```
+
+Source files are in `src/`, with tests in `tests/`. The generated `main.js` is committed so Obsidian users can install the plugin directly.
 
 ## Data handling
 

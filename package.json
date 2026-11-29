@@ -1,0 +1,21 @@
+{
+  "name": "obsidian-maritime-compliance",
+  "version": "0.2.0",
+  "description": "Obsidian plugin for maritime compliance notes.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs development",
+    "build": "node esbuild.config.mjs production",
+    "test": "vitest run"
+  },
+  "keywords": ["obsidian", "maritime", "eu-ets", "fueleu", "cii"],
+  "author": "Ingeniat Estudios y Proyectos SL",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.7.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
